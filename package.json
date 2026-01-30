@@ -43,7 +43,7 @@
     "@remotion/eslint-config": "4.0.174",
     "@types/react": "^18.0.26",
     "@types/web": "^0.0.143",
-    "eslint": "^8.43.0",
+    "eslint": "^9.26.0",
     "prettier": "^3.3.2",
     "typescript": "^5.4.5"
   },
