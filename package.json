@@ -25,7 +25,7 @@
     "axios": "^1.7.2",
     "dayjs": "^1.11.11",
     "dotenv": "^16.4.5",
-    "fastify": "^4.28.0",
+    "fastify": "^5.7.3",
     "fastify-api-key": "^1.0.2",
     "iconsax-react": "^0.0.8",
     "mapbox-gl": "^3.4.0",
